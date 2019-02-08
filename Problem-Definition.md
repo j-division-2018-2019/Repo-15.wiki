@@ -13,7 +13,7 @@ What do you want the robot to do?|Establish objective|The robot should move on a
 People of what age are going to use this robot?|Establish objective|Definitely people of age above 15.
 Do you want any specific customizations for the design?|Establish objective|Yes. The robot should have 'easy to carry' handles and should be rugged|
 How much payload do you want it to carry?|Identify constraints|At least 100 gms|
-How much distance do you want the robot to cover|Establish constraints|The rope is 5 meters long
+How much distance do you want the robot to cover|Establish constraints|It should cover a distance of 5 meters over the rope. 
 What is the maximum cost of the robot?|Identify constraints|The total cost should not be more than Rs. 4000|
 What should be the size of this robot?|Identify constraints|It should fit within a container of size 20cm x 20cm x 20cm.|
 What should be the weight of this robot?|Identify constraints|It should not weigh more than 1.5 kgs.|

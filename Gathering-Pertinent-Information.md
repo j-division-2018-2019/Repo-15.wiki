@@ -14,6 +14,8 @@ Applications of robotics are found in various fields like medical, engineering, 
 
 # Existing Solutions
 ## (i) ME112 Sloth robot project
+![sloth_robot](https://i.ytimg.com/vi/rBT2Zo-PL0w/maxresdefault.jpg)
+
 ### Introduction
 A rope climbing robot using four bar mechanism, which enables the robot to climb over an inclined ropeway. In this research, our main aim is to achieve a desired coupler curve using a four bar mechanism.  [3]
 ### Mechanism
@@ -28,6 +30,8 @@ The robot uses a pair of identical four bar mechanisms, with 180º phase shift. 
 [Video of this model](https://www.youtube.com/watch?v=rBT2Zo-PL0w&t=543s)
  
 ## (ii) Rope Climbing Robot with Surveillance Capability 
+
+![Surveillance](https://i.ytimg.com/vi/6WCSvenmQAg/hqdefault.jpg)
 ### Introduction
 In the past, different engineers and researchers developed robots capable of climbing for various purposes.These developed  
 robots were capable of climbing the rope in both horizontal and vertical directions.  [4]

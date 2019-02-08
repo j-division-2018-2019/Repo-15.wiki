@@ -9,7 +9,7 @@ Fig. Carrying the payload by load carrier.
 Applications of robotics are found in various fields like medical, engineering, inspection, automation and military. Domain-based robots have various objectives and tasks to perform. For example, military based robots are designed to perform critical tasks on or off the battlefield. Military men used to use ropes to move from one mountain terrain to another carrying payload with them. This was dangerous as well as difficult to travel for longer distances. A robot was developed to solve this problem which has four wheels. The wheels have to be fixed to a rope which allows the robot to move on it.[2]
 
 # Existing Solutions
-## (i)ME112 Sloth robot project
+## (i) ME112 Sloth robot project
 ### Introduction
 A rope climbing robot using four bar mechanism, which enables the robot to climb over an inclined ropeway. In this research, our main aim is to achieve a desired coupler curve using a four bar mechanism.  [3]
 ### Mechanism
@@ -23,7 +23,7 @@ The robot uses a pair of identical four bar mechanisms, with 180º phase shift. 
 6.Battery  
 [Video of this model](https://www.youtube.com/watch?v=rBT2Zo-PL0w&t=543s)
  
-## (ii)Rope Climbing Robot with Surveillance Capability 
+## (ii) Rope Climbing Robot with Surveillance Capability 
 ### Introduction
 In the past, different engineers and researchers developed robots capable of climbing for various purposes.These developed  
 robots were capable of climbing the rope in both horizontal and vertical directions.  [4]
@@ -40,7 +40,7 @@ Transmitted video from the camera to the computer is clear and stable. Hence the
 7.Camera  
 [Click here to know more] http://www.mecs-press.org/ijisa/ijisa-v5-n9/IJISA-V5-N9-1.pdf
  
-## (iii)Mini Rope Walking Robot
+## (iii) Mini Rope Walking Robot
 This is a very basic model of rope walking bot which can be made in very less time and is highly cost effective. It basically just consists of toy servo motors, arduino, some wires for connection and a material for body. The major drawbacks of this model are it it highly unstable, and cannot carry any payload. The model is not at all rugged and sturdy. [5]
 
 ### Mechanism
@@ -54,7 +54,7 @@ The mechanism is very simple. The front loop is pushed forward using a toy servo
 
 [Video of this model.](https://www.youtube.com/watch?v=cXpUtTX2Yvg)
 
-## (iv)Robot movement based on pulleys.
+## (iv) Robot movement based on pulleys.
 ### Mechanism
 The robot moves on pulleys. The robot senses the hand of the user and starts moving in the opposite direction .
 The robot is rugged. The robot is not stable enough to carry the payload and move on the rope.

@@ -85,12 +85,15 @@ The robot should move on rope with stability and should be able to lift payload 
 ## Identifying functions
 
 1.The robot should be well balanced over the rope and have slippage protection from the sides and keep the payload safe.
+
 2. The robot should be able to detect an obstacle in front of it and notify the user with a buzzer sound if it detects it and should also apply the brakes and stop the motion immediately.
+
 3. The robot should have emergency stop option on the remote control and should be able to stop the motion immediately on pressing the kill power button.
-3. The robot should lift the payload by itself and drop it in the storage area designed and should transport it over the distance.
+
+4. The robot should lift the payload by itself and drop it in the storage area designed and should transport it over the distance.
 
 ### Problem Definition version 1.3
-The robot should move on rope with stability and should be able to lift payload of at least 100 gms. It should be easy to carry i.e. it should fit within 20 * 20 * 20 cms dimensions and should not weigh more than 1.5 kgs. It should be user friendly. The robot should not cost more than Rs. 4000. It should run for at least 2 hrs on a single charge and should cover a distance of five meters in one go carrying the payload. The robot should not slip over from the sides and should keep the payload safe from any damage.It should also detect any obstacle in front of it and notify the user with a buzzer sound if it detects it and should also apply the brakes and stop the motion immediately. The controls given to the user should have an option of emergency stop and the robot should have a mechanism to stop the motion on pressing the stop option by the user. It should also be able to lift the payload with a hand gripper and keep it in the storage area designed in it. For easy access, it should be remotely controlled. 
+The robot should move on rope with stability and should be able to lift payload of at least 100 gms. It should be easy to carry i.e. it should fit within 20 * 20 * 20 cms dimensions and should not weigh more than 1.5 kgs. It should be user friendly. The robot should not cost more than Rs. 4000. It should last for at least 2 hrs on a single charge. It  should cover a distance of five meters over the rope in one run carrying the payload. The robot should not slip over from the sides and should keep the payload safe from any damage. It should also detect any obstacle in front of it and notify the user with a buzzer sound if it detects it and should also apply the brakes and stop the motion immediately. The controls given to the user should have an option of emergency stop and the robot should have a mechanism to stop the motion on pressing the stop button by the user. It should also be able to lift the payload with a hand gripper and keep it in the storage area designed for it. For easy access, the robot should be remotely controlled. 
 
  
  

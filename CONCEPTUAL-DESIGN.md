@@ -7,7 +7,7 @@ The robot should move on rope with stability and should be able to lift payload 
 
 ## BLACK BOX
 
-![blackbox png](https://user-images.githubusercontent.com/47087402/52986989-7bf82000-341f-11e9-8c14-88a4f250609b.png)
+![blackbox revised](https://user-images.githubusercontent.com/47087402/52988622-004da180-3426-11e9-8725-f1c3d4e242ce.png)
 
 ***
 ## USER INTERACTION TABLE
@@ -24,8 +24,7 @@ User Input|System Behaviour
 12 Turn off the robot|-
 ***
 ## FUNCTION TREE
-![functionaltree1](https://user-images.githubusercontent.com/47087402/52986963-6551c900-341f-11e9-83e3-2fe31b8f3159.png)
-
+![functin chart revised](https://user-images.githubusercontent.com/47087402/52988624-02affb80-3426-11e9-9f9a-2238252b7dea.png)
 ***
 ## GLASS BOX
 ![glassbox1](https://user-images.githubusercontent.com/47087402/52986966-6aaf1380-341f-11e9-9633-97262aecdd9e.png)

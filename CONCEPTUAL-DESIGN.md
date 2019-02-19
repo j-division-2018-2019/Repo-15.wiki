@@ -27,7 +27,7 @@ User Input|System Behaviour
 ![functin chart revised](https://user-images.githubusercontent.com/47087402/52988624-02affb80-3426-11e9-9f9a-2238252b7dea.png)
 ***
 ## GLASS BOX
-![glassbox1](https://user-images.githubusercontent.com/47087402/52986966-6aaf1380-341f-11e9-9633-97262aecdd9e.png)
+![glass revised](https://user-images.githubusercontent.com/47087402/52989143-18bebb80-3428-11e9-9683-e44cb175249b.png)
 
 ***
 

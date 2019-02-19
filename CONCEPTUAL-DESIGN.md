@@ -18,9 +18,10 @@ User Input|System Behaviour
 -|4 Store the payload
 5 Input the desired movement direction(via remote control)|6 Start the movement in input direction
 7 Place obstacle in the way|8 Apply emergency brakes along with notification
--|9 Drop the payload
-10 Collect payload|-
-11 Turn off the robot|-
+-|9 Pause for 5 seconds and continue motion in the same direction.
+-|10 Drop the payload after the motion is completed.
+11 Collect payload|-
+12 Turn off the robot|-
 ***
 ## FUNCTION TREE
 ![functionaltree1](https://user-images.githubusercontent.com/47087402/52986963-6551c900-341f-11e9-83e3-2fe31b8f3159.png)

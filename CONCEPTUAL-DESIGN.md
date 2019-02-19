@@ -6,13 +6,20 @@ The robot should move on rope with stability and should be able to lift payload 
 ***
 
 ## BLACK BOX
-***
 
-## GLASS BOX
-***
+![blackbox png](https://user-images.githubusercontent.com/47087402/52986989-7bf82000-341f-11e9-8c14-88a4f250609b.png)
 
+***
 ## FUNCTION TREE
+![functionaltree1](https://user-images.githubusercontent.com/47087402/52986963-6551c900-341f-11e9-83e3-2fe31b8f3159.png)
+
 ***
+## GLASS BOX
+![glassbox1](https://user-images.githubusercontent.com/47087402/52986966-6aaf1380-341f-11e9-9633-97262aecdd9e.png)
+
+***
+
+
 ## MORPHOLOGICAL CHART
 ***
 FUNCTIONS|MEANS OF ACHIEVING 1|MEANS OF ACHIEVING 2|MEANS OF ACHIEVING 3|MEANS OF ACHIEVING 4

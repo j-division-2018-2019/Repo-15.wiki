@@ -24,10 +24,10 @@ User Input|System Behaviour
 12 Turn off the robot|-
 ***
 ## FUNCTION TREE
-![functin chart revised](https://user-images.githubusercontent.com/47087402/52988624-02affb80-3426-11e9-9f9a-2238252b7dea.png)
+![capture1](https://user-images.githubusercontent.com/47087402/53145509-7557dd00-35c6-11e9-88e8-e2e2f11ebfec.PNG)
 ***
 ## GLASS BOX
-![glass revised](https://user-images.githubusercontent.com/47087402/52989143-18bebb80-3428-11e9-9683-e44cb175249b.png)
+![capture](https://user-images.githubusercontent.com/47087402/53145518-7db01800-35c6-11e9-8a9d-73022ec4e897.PNG)
 
 ***
 
@@ -45,8 +45,7 @@ Power input|Battery|DC adapter|Solar cell powered|
 
 ## CONCEPTUAL DESIGNS
 
-### Design 1:![new doc 2019-02-18 23 52 37_1](https://user-images.githubusercontent.com/47087402/52970725-edfa4600-33da-11e9-8a60-8c16320ebf82.jpg)
-Wheel motion
+### Design 1:![new doc 2019-02-21 10 19 56_1](https://user-images.githubusercontent.com/47087402/53144654-1d6ba700-35c3-11e9-9119-70aec1a314ab.jpg)
 
 ### Design 2:![new doc 2019-02-18 23 52 37_2](https://user-images.githubusercontent.com/47087402/52970730-f2266380-33da-11e9-85e1-8ca86aac19c9.jpg)
 Four bar mechanism

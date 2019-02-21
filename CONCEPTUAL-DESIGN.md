@@ -36,7 +36,7 @@ User Input|System Behaviour
 ***
 FUNCTIONS|MEANS OF ACHIEVING 1|MEANS OF ACHIEVING 2|MEANS OF ACHIEVING 3|MEANS OF ACHIEVING 4
 -|-|-|-|-
-MOVEMENT|Four bar mechanism|Wheel based mechanism|Piston based mechanism|Chain mechanism
+Movement|Four bar mechanism|Wheel based mechanism|Piston based mechanism|Chain mechanism
 Carrying the payload|Hand gripper|Hook|Platform with vertical movement|
 Notification on obstacle sensing|Buzzer|Led light|Message to the user|
 Obstacle sensing|IR sensor|Ultrasonic sensor||
@@ -57,3 +57,16 @@ Chain Mechanism
 Piston mechanism
 ***
 
+## PUGH CHART
+OBJECTIVES|WEIGHTAGE|DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4
+|-|-|-|-|-|-
+Stability|9|+|+|+|Datum
+Safety(of payload)|8|+|0|+|Datum
+Rugged|6|-|+|+|Datum
+Remote Control|5|0|0|0|Datum
+User Friendly|4|+|+|0|Datum
++Score||21|19|23|0
+-Score||6|0|0|0
+Total||15|19|23|0
+
+The best selected concept is **Design Idea 3**

@@ -56,17 +56,3 @@ Chain Mechanism
 ### Design 4: ![new doc 2019-02-18 23 52 37_4](https://user-images.githubusercontent.com/47087402/52970751-fbafcb80-33da-11e9-9637-81182285f15e.jpg)
 Piston mechanism
 ***
-
-## PUGH CHART
-OBJECTIVES|WEIGHTAGE|DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4
-|-|-|-|-|-|-
-Stability|9|+|+|+|Datum
-Safety(of payload)|8|+|0|+|Datum
-Rugged|6|-|+|+|Datum
-Remote Control|5|0|0|0|Datum
-User Friendly|4|+|+|0|Datum
-+Score||21|19|23|0
--Score||6|0|0|0
-Total||15|19|23|0
-
-The best selected concept is **Design Idea 3**

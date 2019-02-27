@@ -22,18 +22,3 @@
 ***
 ## Need Statement: 
 **There is a need of a smart machine which can move on rope and can carry some payload.**
-
-## Justifications
- *Design Idea No.*|*Objective*|*Score given*|***Justification***
--|-|-|-|
--|Stability|+|There is locking mechanism in the front arm and the body is supported by an extra hook at the rear.
--|Safety|+|Due to much stable motion and platform with sides raised for payload carrying is much safer
-1|Rugged|-|The body is open and total weight of the body is concentrated only at two points on the rope.
--|Remote control|0|The motion is totally remote controlled|
--|User Friendly|+|The 
--|-|-|-|
--|Stability|+|There is smooth linear motion of the arms provided with supporting hook|
--|Safety|0|Stable motion of the robot helps the payload to be safe|
-2|Rugged|+|Body weight is concentrated at 3 points i.e much less friction
--|Remote Control|0|The motion is totally remote controlled
--|User Friendly|+|

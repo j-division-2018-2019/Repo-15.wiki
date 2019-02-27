@@ -52,12 +52,12 @@ Total||15|19|25|0
 
 ## Identified Sub systems list:
 
-**Sl.No**|**Sub system names**|
- -|-
-1|Motion Control Unit
-2|Payload Handling
-3|Emergency Stop & Obstacle Detection
-4|Remote Control
+**Sl.No**|**Sub system names**|**Allotted to**
+ -|-|-
+1|Motion Control Unit|Kuljeet and Jinesh
+2|Payload Handling|Hrithik
+3|Emergency Stop & Obstacle Detection|Karthik
+4|Remote Control|Hrithik
 
 
 ## Interaction Details

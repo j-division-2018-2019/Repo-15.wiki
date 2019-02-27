@@ -42,11 +42,11 @@ Total||15|19|25|0
 -|Remote control|0|The model is remotely operational
 -|User Friendly|-|A little heavier than the other 4 models
 -|-|-|-|
--|Stability|D
--|Safety|D
-4|Rugged|D
--|Remote control|D
--|User Friendly|D
+-|Stability|Datum
+-|Safety|Datum
+4|Rugged|Datum
+-|Remote control|Datum
+-|User Friendly|Datum
 
 
 ## Identified Sub systems list:
@@ -81,6 +81,8 @@ There is data interaction between subsystem 1 & 3, subsystem 1 uses signal from 
 
 There is data interaction between subsystem 1 & 4, subsystem 1 is controlled by subsystem 4.
 
+There is spatial interaction between subsystem 1 & 2,subsystem 1 controls the rope motion which is connected to the payload.
+
 ### Sub System 2
 -|Sub System 1|Sub System 3|Sub System 4|
 -|-|-|-
@@ -95,6 +97,10 @@ There is energy interaction between subsystem 1 & 2, subsystem 1 provides power 
 
 There is data interaction between subsystem 1 & 2, subsystem 2 uses movement control of subsystem 1 to pick and drop payload.
 
+There is data interaction between subsystem 2 & 4, subsystem 2 uses controls inputed of subsystem 1 to pick and drop payload.
+
+There is spatial interaction between subsystem 1 & 2,subsystem 1 controls the rope motion which is connected to the payload.
+
 ### Sub System 3
 -|Sub System 1|Sub System 2|Sub System 4|
 -|-|-|-
@@ -104,8 +110,13 @@ Material Interaction|0|0|0
 Spatial Interaction|0|0|0
 
 **Explanation:**
+
+There is energy interaction between subsystem 1 & 3, subsystem 1 cuts the power of subsystem 3.
+
 There is data interaction between subsystem 1 & 3, subsystem 1 uses signal from subsystem 3 to stop the robot.
+
 There is data interaction between subsystem 3 & 4, subsystem 3 uses signal from subsystem 4 to stop the robot.
+
 ### Sub System 4
 -|Sub System 1|Sub System 2|Sub System 3|
 -|-|-|-
@@ -115,5 +126,9 @@ Material Interaction|0|0|0
 Spatial Interaction|0|0|0
 
 **Explanation:**
- There is data interaction between subsystem 1 & 4, subsystem 1 is controlled by subsystem 4.
+
+There is data interaction between subsystem 1 & 4, subsystem 1 is controlled by subsystem 4.
+
+There is data interaction between subsystem 2 & 4, subsystem 2 uses controls inputed of subsystem 1 to pick and drop payload.
+
 There is data interaction between subsystem 3 & 4, subsystem 3 uses signal from subsystem 4 to stop the robot.

@@ -45,6 +45,8 @@ Material Interaction|0|0|0
 Spatial Interaction|0|0|0
 
 **Explanation:**
+There is data interaction between subsystem 1 & 2,subsystem2 uses movement control of subsystem1 to pick and drop payload.
+There is data interaction between subsystem 1 & 3, subsystem 1 uses signal from subsystem 3 to stop the robot.
 
 ### Sub System 2
 -|Sub System 1|Sub System 3|Sub System 4|

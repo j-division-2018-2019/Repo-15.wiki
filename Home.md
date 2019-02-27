@@ -30,10 +30,10 @@
 -|Safety|+|Due to much stable motion and platform with sides raised for payload carrying is much safer
 1|Rugged|-|The body is open and total weight of the body is concentrated only at two points on the rope.
 -|Remote control|0|The motion is totally remote controlled|
--|User Friendly|+|
+-|User Friendly|+|The 
 -|-|-|-|
--|Stability|+
--|Safety|0
-2|Rugged|+
--|Remote Control|0
--|User Friendly|+
+-|Stability|+|There is smooth linear motion of the arms provided with supporting hook|
+-|Safety|0|Stable motion of the robot helps the payload to be safe|
+2|Rugged|+|Body weight is concentrated at 3 points i.e much less friction
+-|Remote Control|0|The motion is totally remote controlled
+-|User Friendly|+|

@@ -130,3 +130,19 @@ References
 [18] https://m.media-amazon.com/images/S/aplus-seller-content-images-us-east-1/ATVPDKIKX0DER/A2WIZBA4LZM5RA/cb98553a-1cf6-4bf9-8417-252427302b1c._CR0,0,1455,1455_PT0_SX300__.jpg
 
 [19] https://images-na.ssl-images-amazon.com/images/I/816-FhWxCnL._SX425_.jpg
+
+
+
+
+-|-|-|-|
+-|Stability|+
+-|Safety|+
+3|Rugged|+
+-|Remote control|0
+-|User Friendly|0
+-|-|-|-|
+-|Stability|D
+-|Safety|D
+4|Rugged|D
+-|Remote control|D
+-|User Friendly|D

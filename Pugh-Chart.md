@@ -64,21 +64,22 @@ Total||15|19|25|0
 ### Sub System 1
 -|Sub System 2|Sub System 3|Sub System 4|
 -|-|-|-
-Energy  Interaction|0|0|0
+Energy  Interaction|1|1|0
 Data Interaction|1|1|1
 Material Interaction|0|0|0
-Spatial Interaction|0|0|0
+Spatial Interaction|1|0|0
 
 **Explanation:**
 There is data interaction between subsystem 1 & 2, subsystem 2 uses movement control of subsystem 1 to pick and drop payload.  There is data interaction between subsystem 1 & 3, subsystem 1 uses signal from subsystem 3 to stop the robot.
   There is data interaction between subsystem 1 & 4, subsystem 1 is controlled by subsystem 4.
+
 ### Sub System 2
 -|Sub System 1|Sub System 3|Sub System 4|
 -|-|-|-
-Energy  Interaction|0|0|0
-Data Interaction|1|0|0
+Energy  Interaction|1|0|0
+Data Interaction|1|0|1
 Material Interaction|0|0|0
-Spatial Interaction|0|0|0
+Spatial Interaction|1|0|0
 
 **Explanation:**
 There is data interaction between subsystem 1 & 2, subsystem 2 uses movement control of subsystem 1 to pick and drop payload.
@@ -86,7 +87,7 @@ There is data interaction between subsystem 1 & 2, subsystem 2 uses movement con
 ### Sub System 3
 -|Sub System 1|Sub System 2|Sub System 4|
 -|-|-|-
-Energy  Interaction|0|0|0
+Energy  Interaction|1|0|0
 Data Interaction|1|0|1
 Material Interaction|0|0|0
 Spatial Interaction|0|0|0
@@ -98,7 +99,7 @@ There is data interaction between subsystem 3 & 4, subsystem 3 uses signal from 
 -|Sub System 1|Sub System 2|Sub System 3|
 -|-|-|-
 Energy  Interaction|0|0|0
-Data Interaction|1|0|1
+Data Interaction|1|1|1
 Material Interaction|0|0|0
 Spatial Interaction|0|0|0
 

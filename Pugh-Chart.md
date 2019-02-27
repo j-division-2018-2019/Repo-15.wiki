@@ -34,7 +34,7 @@ Total||15|19|25|0
 -|Safety|0|Stable motion of the robot helps the payload to be safe|
 2|Rugged|+|Body weight is concentrated at 3 points i.e much less friction
 -|Remote Control|0|The motion is totally remote controlled
--|User Friendly|+|
+-|User Friendly|+|Aesthetically pleasing
 -|-|-|-|
 -|Stability|+|It is stable due to its 4 arms which are controlled by a very stable chain mechanism
 -|Safety|+|It houses a pulley mechanism which has raised sides for payload safety

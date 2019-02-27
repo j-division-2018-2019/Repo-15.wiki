@@ -28,7 +28,7 @@ Total||15|19|25|0
 -|Safety|+|Due to much stable motion and platform with sides raised for payload carrying is much safer
 1|Rugged|-|The body is open and total weight of the body is concentrated only at two points on the rope.
 -|Remote control|0|The motion is totally remote controlled|
--|User Friendly|+|The 
+-|User Friendly|+|It is compact in size
 -|-|-|-|
 -|Stability|+|There is smooth linear motion of the arms provided with supporting hook|
 -|Safety|0|Stable motion of the robot helps the payload to be safe|
@@ -70,8 +70,16 @@ Material Interaction|0|0|0
 Spatial Interaction|1|0|0
 
 **Explanation:**
-There is data interaction between subsystem 1 & 2, subsystem 2 uses movement control of subsystem 1 to pick and drop payload.  There is data interaction between subsystem 1 & 3, subsystem 1 uses signal from subsystem 3 to stop the robot.
-  There is data interaction between subsystem 1 & 4, subsystem 1 is controlled by subsystem 4.
+
+There is energy interaction between subsystem 1 & 2, subsystem 1 provides power for payload movements.
+
+There is energy interaction between subsystem 1 & 3, subsystem 1 cuts the power of subsystem 3.
+
+There is data interaction between subsystem 1 & 2, subsystem 2 uses movement control of subsystem 1 to pick and drop the payload.
+
+There is data interaction between subsystem 1 & 3, subsystem 1 uses signal from subsystem 3 to stop the robot.
+
+There is data interaction between subsystem 1 & 4, subsystem 1 is controlled by subsystem 4.
 
 ### Sub System 2
 -|Sub System 1|Sub System 3|Sub System 4|
@@ -82,6 +90,9 @@ Material Interaction|0|0|0
 Spatial Interaction|1|0|0
 
 **Explanation:**
+
+There is energy interaction between subsystem 1 & 2, subsystem 1 provides power for payload movements.
+
 There is data interaction between subsystem 1 & 2, subsystem 2 uses movement control of subsystem 1 to pick and drop payload.
 
 ### Sub System 3

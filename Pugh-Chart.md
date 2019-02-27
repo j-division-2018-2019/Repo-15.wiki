@@ -12,12 +12,12 @@ OBJECTIVES|WEIGHTAGE|DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4
 |-|-|-|-|-|-
 Stability|9|+|+|+|Datum
 Safety(of payload)|8|+|0|+|Datum
-Rugged|6|-|+|+|Datum
+Rugged|6|-|+|++|Datum
 Remote Control|5|0|0|0|Datum
-User Friendly|4|+|+|0|Datum
-+Score||21|19|23|0
--Score||6|0|0|0
-Total||15|19|23|0
+User Friendly|4|+|+|-|Datum
++Score||21|19|29|0
+-Score||6|0|4|0
+Total||15|19|25|0
 
 ### The Best selected concept is **Design Idea 3**
 ***

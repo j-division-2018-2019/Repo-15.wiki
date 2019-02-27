@@ -37,15 +37,3 @@
 2|Rugged|+
 -|Remote Control|0
 -|User Friendly|+
--|-|-|-|
--|Stability|+
--|Safety|+
-3|Rugged|+
--|Remote control|0
--|User Friendly|0
--|-|-|-|
--|Stability|D
--|Safety|D
-4|Rugged|D
--|Remote control|D
--|User Friendly|D

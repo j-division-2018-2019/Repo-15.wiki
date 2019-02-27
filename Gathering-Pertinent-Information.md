@@ -135,11 +135,11 @@ References
 
 
 -|-|-|-|
--|Stability|+
--|Safety|+
-3|Rugged|+
--|Remote control|0
--|User Friendly|0
+-|Stability|+|It is stable due to its 4 arms which are controlled by a very stable chain mechanism
+-|Safety|+|It houses a pulley mechanism which has raised sides for payload safety
+3|Rugged|++|It has a rigid structure along with the strong chain which unlike belt, doesn't slip
+-|Remote control|0|The model is remotely operational
+-|User Friendly|-|A little heavier than the other 4 models
 -|-|-|-|
 -|Stability|D
 -|Safety|D

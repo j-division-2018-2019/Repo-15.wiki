@@ -24,27 +24,28 @@ Total||15|19|25|0
 ## Justifications
  *Design Idea No.*|*Objective*|*Score given*|***Justification***
 -|-|-|-|
+**1**|-|-|-|
 -|Stability|+|There is locking mechanism in the front arm and the body is supported by an extra hook at the rear.
 -|Safety|+|Due to much stable motion and platform with sides raised for payload carrying is much safer
-1|Rugged|-|The body is open and total weight of the body is concentrated only at two points on the rope.
+-|Rugged|-|The body is open and total weight of the body is concentrated only at two points on the rope.
 -|Remote control|0|The motion is totally remote controlled|
 -|User Friendly|+|It is compact in size
--|-|-|-|
+**2**|-|-|-|
 -|Stability|+|There is smooth linear motion of the arms provided with supporting hook|
 -|Safety|0|Stable motion of the robot helps the payload to be safe|
-2|Rugged|+|Body weight is concentrated at 3 points i.e much less friction
+-|Rugged|+|Body weight is concentrated at 3 points i.e much less friction
 -|Remote Control|0|The motion is totally remote controlled
 -|User Friendly|+|Aesthetically pleasing
--|-|-|-|
+**3**|-|-|-|
 -|Stability|+|It is stable due to its 4 arms which are controlled by a very stable chain mechanism
 -|Safety|+|It houses a pulley mechanism which has raised sides for payload safety
-3|Rugged|++|It has a rigid structure along with the strong chain which unlike belt, doesn't slip
+-|Rugged|++|It has a rigid structure along with the strong chain which unlike belt, doesn't slip
 -|Remote control|0|The model is remotely operational
 -|User Friendly|-|A little heavier than the other 4 models
--|-|-|-|
+**4**|-|-|-|
 -|Stability|Datum
 -|Safety|Datum
-4|Rugged|Datum
+-|Rugged|Datum
 -|Remote control|Datum
 -|User Friendly|Datum
 

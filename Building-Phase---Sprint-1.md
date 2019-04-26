@@ -2,7 +2,12 @@
 
 ## Fabrication Plan
 
+We are required to create a model which can move on the rope carrying some payload.
+The body may be created by acrylic sheet as it is rugged and light weight. 
+
 ## Interaction aspect details
+
+### Interaction of subsystem 1 with other dubsystems
 -|Sub System 2|Sub System 3|Sub System 4|
 -|-|-|-
 Energy  Interaction|1|1|0

@@ -2,12 +2,13 @@
 
 ## Fabrication Plan
 
-We are required to create a model which can move on the rope carrying some payload.
-The body may be created by acrylic sheet as it is rugged and light weight. 
+We are required to create a model which can move on a rope carrying some payload.
+The body may be created by acrylic sheet as it is rugged and light weight.
+so we fabricated an acrylic body with 20cm*10cm*7cm dimension by  laser cutting an acrylic sheet of 3mm thickness. 
 
 ## Interaction aspect details
 
-### Interaction of subsystem 1 with other dubsystems
+### Interaction of subsystem 1 with other subsystems
 -|Sub System 2|Sub System 3|Sub System 4|
 -|-|-|-
 Energy  Interaction|1|1|0
@@ -29,4 +30,6 @@ There is data interaction between subsystem 1 & 4, subsystem 1 is controlled by 
 
 There is spatial interaction between subsystem 1 & 2,subsystem 1 controls the rope motion which is connected to the payload.
 
-  
+## Simulink program
+
+## Picture of Subsystem  

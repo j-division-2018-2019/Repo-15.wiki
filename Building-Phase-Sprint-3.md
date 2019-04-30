@@ -24,4 +24,8 @@ There is data interaction between subsystem 3 & 4, subsystem 3 uses signal from 
 
 ## Simulink Program
 
+![simulink chart](https://user-images.githubusercontent.com/47087402/56941782-5466b780-6b34-11e9-9f38-8aaf8a31cfd2.PNG)
+
+![simulink out](https://user-images.githubusercontent.com/47087402/56941778-503a9a00-6b34-11e9-9dcd-3103b4f04453.PNG)
+
 ## Picture of Subsystem

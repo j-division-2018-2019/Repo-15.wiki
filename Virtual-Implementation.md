@@ -50,4 +50,8 @@
 
 ![WhatsApp Image 2019-03-10 at 10 12 28 PM](https://user-images.githubusercontent.com/47087402/56798820-38fa6480-6835-11e9-9c24-b58897818308.jpeg)
 
+## Remote Control
 
+### Picture of the application
+
+![app](https://user-images.githubusercontent.com/47087402/56940790-29796500-6b2e-11e9-824e-682f2ec1ec57.PNG)

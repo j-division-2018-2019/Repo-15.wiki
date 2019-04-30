@@ -29,3 +29,5 @@ There is spatial interaction between subsystem 1 & 2,subsystem 1 controls the ro
    **No program is required for this subsystem.**  
 
 ## Picture of subsystem
+
+![payload](https://user-images.githubusercontent.com/47087402/56941748-339e6200-6b34-11e9-9c4a-e40337d5290e.jpeg)

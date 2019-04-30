@@ -32,4 +32,11 @@ There is spatial interaction between subsystem 1 & 2,subsystem 1 controls the ro
 
 ## Simulink program
 
+![simulink out](https://user-images.githubusercontent.com/47087402/56941669-993e1e80-6b33-11e9-8c5e-4ce36e2705b6.PNG)
+
+![simulink chart](https://user-images.githubusercontent.com/47087402/56941677-9f33ff80-6b33-11e9-90af-cf46327fbbf0.PNG)
+
+
 ## Picture of Subsystem  
+
+![final assembly](https://user-images.githubusercontent.com/47087402/56941437-313b0880-6b32-11e9-8a03-d8db5b0e2913.jpeg)

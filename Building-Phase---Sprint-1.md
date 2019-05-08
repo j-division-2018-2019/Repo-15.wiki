@@ -40,3 +40,8 @@ There is spatial interaction between subsystem 1 & 2,subsystem 1 controls the ro
 ## Picture of Subsystem  
 
 ![final assembly](https://user-images.githubusercontent.com/47087402/56941437-313b0880-6b32-11e9-8a03-d8db5b0e2913.jpeg)
+
+## Testing Phase
+
+We fabricated our legs using laser cutting acrylic sheets and designed four bar mechanism using linkage software.
+And tested using bo motors.
